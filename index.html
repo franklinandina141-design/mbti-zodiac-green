@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MBTI × 星座职业测试</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section id="cover" class="card active">
+      <h1>3分钟测出你的天赋职业方向</h1>
+      <p class="sub">MBTI × 星座联合分析 · 绿色小清新版</p>
+      <label>你的星座
+        <select id="zodiac">
+          <option value="白羊座">白羊座</option><option value="金牛座">金牛座</option><option value="双子座">双子座</option>
+          <option value="巨蟹座">巨蟹座</option><option value="狮子座">狮子座</option><option value="处女座">处女座</option>
+          <option value="天秤座">天秤座</option><option value="天蝎座">天蝎座</option><option value="射手座">射手座</option>
+          <option value="摩羯座">摩羯座</option><option value="水瓶座">水瓶座</option><option value="双鱼座">双鱼座</option>
+        </select>
+      </label>
+      <button id="startBtn">开始测试</button>
+    </section>
+
+    <section id="quiz" class="card">
+      <div class="progress"><span id="progressText">1 / 12</span><div class="bar"><i id="barFill"></i></div></div>
+      <h2 id="qTitle"></h2>
+      <div class="options">
+        <button class="opt" data-v="A" id="optA"></button>
+        <button class="opt" data-v="B" id="optB"></button>
+      </div>
+    </section>
+
+    <section id="result" class="card">
+      <h2>你的结果</h2>
+      <p>MBTI倾向：<b id="mbti"></b></p>
+      <p>星座：<b id="zodiacText"></b></p>
+      <div id="desc"></div>
+      <h3>适合职业方向</h3>
+      <ul id="jobs"></ul>
+      <p class="tip">这份结果用于自我探索，不代替专业职业咨询。你可以结合现实经历做最终决策。</p>
+      <a id="cta" href="https://3d-tarot-site.vercel.app" target="_blank">进入你的塔罗站继续深度解读</a>
+      <button id="restartBtn">再测一次</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

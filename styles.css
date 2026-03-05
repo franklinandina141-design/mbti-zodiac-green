@@ -1,6 +1,6 @@
-body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:linear-gradient(135deg,#eefcf2,#d8f3dc);color:#184e2e}
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:url('./assets/leaf-bg.jpg') center/cover fixed no-repeat;color:#184e2e}
 .app{max-width:760px;margin:24px auto;padding:16px}
-.card{display:none;background:#ffffffcc;border:1px solid #b7e4c7;border-radius:16px;padding:22px;box-shadow:0 8px 24px #8dc9a433}
+.card{display:none;background:rgba(255,255,255,.86);backdrop-filter:blur(3px);border:1px solid #b7e4c7;border-radius:16px;padding:22px;box-shadow:0 10px 30px #6aa87a33}
 .card.active{display:block}
 h1{font-size:30px;margin:0 0 10px} .sub{color:#40916c;margin:0 0 18px}
 label{display:block;margin-bottom:14px;font-weight:600}select{display:block;margin-top:8px;padding:10px;border-radius:10px;border:1px solid #95d5b2;background:white}
